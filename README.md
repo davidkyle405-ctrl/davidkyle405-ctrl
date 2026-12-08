@@ -1,6 +1,6 @@
 <h1 align="center">💙 HELLO, WORLD!</h1>
 
-<h2 align="center">I'm Kassandra Kyle David</h2>
+<h2 align="center">I'm Kassandra Kyle David Collarin</h2>
 
 <h3 align="center">INFORMATION TECHNOLOGY STUDENT</h3>
 
