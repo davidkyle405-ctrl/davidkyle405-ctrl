@@ -23,6 +23,7 @@ HEllO! I'm an Information technology student who is willing to learn all the pro
   - CSS
   - PHYTHON
 
-    My Goal!
+   MY GOAL! 
+
     To improve my programming skills and become a successful IT professional
 
