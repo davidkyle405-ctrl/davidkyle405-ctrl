@@ -35,8 +35,4 @@ about programming, technology, and continuous learning.
   💙 Learning today, building tomorrow. 💙
 </h3>
 
-Where to paste: GitHub → README.md → pencil icon → paste → Commit changes.
-
-💙
-IT: STUDENT
 
