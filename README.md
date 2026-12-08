@@ -1,9 +1,28 @@
-## Hi there 👋
-  
+## Hi there, I'm Kassandra!
+About me 
+HEllO! I'm an Information technology student who is willing to learn all the programming methods!
 
-Here are some ideas to get you started:
+- 🔭 I’m currently working on ... Being IT Student
+- 🌱 I’m currently learning ... new programming skills
+- ⚡ Fun fact: ... js learning the things that i don't like. hehe
 
-- 🔭 I’m currently working on ... my github introduction
-- 🌱 I’m currently learning ... how to edit my introduction 
-- ⚡ Fun fact: ... i'm currently learning the things that i don't like js to survive 
+  MY HOBBIES!
+  - Watching horror movies and action movies
+  - Eating
+  - Playing ML
+ 
+    The things that i want to learn
+    - Guitar
+    - Programming
+    - Drums
+      
+
+  Programming languages that i want to learn ASAP
+  - JAVA
+  - HTML
+  - CSS
+  - PHYTHON
+
+    My Goal!
+    To improve my programming skills and become a successful IT professional
 
