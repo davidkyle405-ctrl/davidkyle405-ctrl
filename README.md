@@ -45,5 +45,5 @@
 
 ---
 
-<h3 align="center">💙 Learning today, building tomorrow! 💙</h3>
+<h3 align="center"> Learning today, building tomorrow! </h3>
 
