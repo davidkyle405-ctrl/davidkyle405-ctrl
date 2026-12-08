@@ -1,30 +1,42 @@
-## Hi there, I'm Kassandra!
-About me 
+<h1 align="center">💙 HELLO, WORLD!</h1>
 
-HEllO! I'm an Information technology student who is willing to learn all the programming methods!
+<h2 align="center">I'm Kassandra Kyle David</h2>
 
-- 🔭 I’m currently working on ... Being IT Student
-- 🌱 I’m currently learning ... new programming skills
-- ⚡ Fun fact: ... js learning the things that i don't like. hehe
+<h3 align="center">INFORMATION TECHNOLOGY STUDENT</h3>
 
-  MY HOBBIES!
-  - Watching horror movies and action movies
-  - Eating
-  - Playing ML
- 
-    The things that i want to learn
-    - Guitar
-    - Programming
-    - Drums
-      
+<p align="center">
+  <img src="https://img.shields.io/badge/IT-Student-2563EB?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Java-Learning-60A5FA?style=for-the-badge" />
+</p>
 
-  Programming languages that i want to learn ASAP
-  - JAVA
-  - HTML
-  - CSS
-  - PHYTHON
+---
 
-   MY GOAL! 
+🌐 ABOUT ME
 
-    To improve my programming skills and become a successful IT professional
+Hello! I'm Kassandra Kyle David, an
+Information Technology student passionate
+about programming, technology, and continuous learning.
+
+💻 CURRENTLY LEARNING
+
+- Java Programming
+- HTML
+- CSS
+
+🎯 MY GOALS
+
+- Improve my coding skills.
+- Explore new technologies.
+- Become a skilled IT professional.
+
+---
+
+<h3 align="center">
+  💙 Learning today, building tomorrow. 💙
+</h3>
+
+Where to paste: GitHub → README.md → pencil icon → paste → Commit changes.
+
+💙
+IT: STUDENT
 
